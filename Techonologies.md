@@ -1,6 +1,6 @@
 In this project i use:
 
-* HTML 
-* CSS 
-* vanilla JS
-* D3.js library
+* `HTML` 
+* `CSS` 
+* `Vanilla JS`
+* `D3.js
